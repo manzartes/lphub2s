@@ -80,4 +80,4 @@ with col3:
 
 # --- RODAPÉ ---
 st.divider()
-st.markdown("<p style='text-align: center; color: gray;'>Desenvolvido para operações de vendas de alta performance. ⚡</p>", unsafe_allow_html=True)
+st.markdown("<p style='text-align: center; color: gray;'>Desenvolvido por Renê Denófrio Manzano para operações de vendas de alta performance. ⚡</p>", unsafe_allow_html=True)
